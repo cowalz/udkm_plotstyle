@@ -6,7 +6,7 @@ Package for applying the UDKM Matplotlib style sheet.
 
 ### Requirements
 
-- Python 3.11 or higher
+- Python 3.10 or higher
 
 ### Setup
 
@@ -21,7 +21,6 @@ pip install git+https://github.com/cowalz/udkm_plotstyle@main
 For a fixed previous version, replace `main` with the desired version tag, e.g. `1.0.0`.
 
 This installs the `udkm_plotstyle` package along with all runtime dependencies:
-- ipykernel
 - matplotlib
 
 ## Usage
