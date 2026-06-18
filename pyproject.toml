@@ -7,7 +7,7 @@ name = "udkm_plotstyle"
 version = "1.0.0"
 description = "Matplotlib style for the UDKM group"
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.10"
 keywords = ["udkm", "matplotlib", "style", "plot"]
 authors = [
   {name = "UDKM", email = "udkm-group@uni-potsdam.de"},
@@ -17,8 +17,7 @@ maintainers = [
   {name = "Constantin Walz", email = "cwalz@uni-potsdam.de"}
 ]
 dependencies = [
-    "ipykernel>=7.2.0",
-    "matplotlib>=3.10.0",
+    "matplotlib>=3.10"
 ]
 [tool.setuptools.packages.find]
 where = ["."]

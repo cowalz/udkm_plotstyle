@@ -1,6 +1,6 @@
 # UDKM Plotstyle
 
-Tiny package for applying the packaged Matplotlib style sheet.
+Package for applying the UDKM Matplotlib style sheet.
 
 ## Installation
 
